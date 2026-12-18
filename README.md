@@ -13,3 +13,6 @@ I'm always curious about ideas and methods beyond my primary areas of interest, 
 - [Coding-Samples](https://github.com/khushishah-18/Coding-Samples): start here for selected work in Stata, R and Python
 
 **Tools:** Stata, R, Python, QGIS, LaTeX
+
+### Get in touch
+If anything here catches your interest, or you'd simply like to say hello, I'd be glad to connect on [LinkedIn](www.linkedin.com/in/khushis18)!

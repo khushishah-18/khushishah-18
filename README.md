@@ -1,6 +1,6 @@
 # Hi, I'm Khushi :)
 
-I'm an MA Economics student at the University of British Columbia, interested in economic history, development and applied microeconomics. I like questions about how past situations and contexts shape the present.
+I'm studying Economics at the University of British Columbia (MA), with interests in economic history, development, and labour economics. I enjoy exploring how the past shapes the present, particularly through the persistence of historical institutions and their influence on economic outcomes.
 
 **Current projects**
 - MA thesis on ancestral customs and inequality within and between groups in Sub-Saharan Africa

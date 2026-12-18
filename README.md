@@ -15,4 +15,4 @@ I'm always curious about ideas and methods beyond my primary areas of interest, 
 **Tools:** Stata, R, Python, QGIS, LaTeX
 
 ### Get in touch
-If anything here catches your interest, or you'd simply like to say hello, I'd be glad to connect on [LinkedIn](www.linkedin.com/in/khushis18)!
+If anything here catches your interest, or you'd simply like to say hello, I'd be glad to connect on [LinkedIn](https://www.linkedin.com/in/khushis18)!

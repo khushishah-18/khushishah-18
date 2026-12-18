@@ -1,4 +1,4 @@
-# Hi, I'm Khushi
+# Hi, I'm Khushi :)
 
 I'm an MA Economics student at the University of British Columbia, interested in economic history, development and applied microeconomics. I like questions about how past situations and contexts shape the present.
 

@@ -6,7 +6,8 @@ I'm always curious about ideas and methods beyond my primary areas of interest, 
 
 **Current projects**
 - MA thesis on ancestral customs and inequality within and between groups in Sub-Saharan Africa
-- Research assistant work on intergroup conflict (UBC) and historical US census microdata (York University)
+- Research assistant work on intergroup conflict (UBC)
+- Research assistant work on historical fertility using US census micro-data (York University)
 
 **Code**
 - [Coding-Samples](https://github.com/khushishah-18/Coding-Samples): start here for selected work in Stata, R and Python
